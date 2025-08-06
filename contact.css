@@ -1,0 +1,45 @@
+body{
+    background-image: url(bcg.jpeg);
+    background-size: 1550px 700px;
+    background-repeat: no-repeat;
+    
+}
+
+form{
+    border: solid 1px rgb(20, 214, 39) hidden;
+    width: 500px;
+    padding-left: 20px;
+    margin-left: 300px;
+}
+h1{
+    color: rgb(78, 0, 246);
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+label{
+    color: rgb(136, 188, 39);
+    font-size: 20px;
+    font-weight: bold;
+
+}
+input{
+height: 16px;
+width: 350px;
+border-radius: 20px;
+}
+textarea{
+    width: 400px;
+}
+button{
+height: 40px;
+width: 110px;
+background-color: brown;
+font-size: 30px;
+border-radius: 40px;
+font-weight: bold;
+}
+button:hover{
+    background-color: violet;
+}
+
